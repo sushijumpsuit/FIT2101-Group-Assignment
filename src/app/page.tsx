@@ -3,7 +3,7 @@ import Image from "next/image";
 import { title } from "process";
 import {useState} from 'react';
 import PopUp from '@/components/PopUp';
-
+import BacklogCard from "@/components/BacklogCard";
 export default function Home() {
   const [isOpen, setIsOpen] = useState(false);
   const bounty = {
@@ -50,6 +50,9 @@ export default function Home() {
           <p>Example Data</p>
         </div>
       </PopUp>
+      <div className="w-full max-w-5xl mt-8">
+        <BacklogCard />
+      </div>
     </main>
   );
 }
