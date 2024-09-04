@@ -4,6 +4,12 @@ import { title } from "process";
 import {useState} from 'react';
 import PopUp from '@/components/PopUp';
 import BacklogCard from "@/components/BacklogCard";
+<<<<<<< Updated upstream
+=======
+import IndividualTaskInfo from "@/components/IndividualTask";
+import DropDown from "@/components/DropDown/DropDown";
+import NavBar from "@/components/NavigatorBar";
+>>>>>>> Stashed changes
 export default function Home() {
   const [isOpen, setIsOpen] = useState(false);
   const bounty = {
@@ -16,7 +22,16 @@ export default function Home() {
   }
 
   return (
+<<<<<<< Updated upstream
     <main className="flex min-h-screen flex-col items-center justify-between p-24">
+=======
+    <main className="w-full flex min-h-screen ">
+      <NavBar />
+      <div className="flex-1 flex flex-col items-center justify-between p-24 ml-64">
+      <div className="w-full mt-8">
+        <BacklogCard /> {/* Add BacklogCard component here */}
+      </div>
+>>>>>>> Stashed changes
       <div className="flex flex-col items-center justify-center min-h-screen py-2">
         <button onClick={openModal}>Open Pop Up</button>
       </div>
@@ -50,8 +65,16 @@ export default function Home() {
           <p>Example Data</p>
         </div>
       </PopUp>
+<<<<<<< Updated upstream
       <div className="w-full max-w-5xl mt-8">
         <BacklogCard />
+=======
+      <section className="w-full mt-10">
+        <h2 className="text-xl font-bold mb-4">Task Form</h2>
+        {/*<DropDown /> {/* Adding your DropDown component */}
+      </section>
+      <AddTaskPage />
+>>>>>>> Stashed changes
       </div>
     </main>
   );
