@@ -89,7 +89,11 @@ const BacklogCard = ({taskOpen, setTaskOpen, createOpen, setCreateOpen}: Backlog
             >
               Delete Task
             </button>
+<<<<<<< Updated upstream
             <button className="px-4 py-2 bg-gray-300 text-gray-700 font-semibold rounded-md shadow-md hover:bg-gray-400" onClick={()=>{setCreateOpen(true)}}>
+=======
+            <button className="px-4 py-2 bg-gray-300 text-gray-700 font-semibold rounded-md shadow-md hover:bg-green-400" onClick={() => { setCreateOpen(true) }}>
+>>>>>>> Stashed changes
               Create Task
             </button>
           </div>
@@ -114,7 +118,11 @@ const BacklogCard = ({taskOpen, setTaskOpen, createOpen, setCreateOpen}: Backlog
                       {/* task Name and Assigned To which member */}
                       <div className="flex-1">
                         <div className="text-lg font-bold">{task.taskName}</div>
+<<<<<<< Updated upstream
                         <div className="text-sm text-gray-600">Assigned to: {task.assignedTo}</div>
+=======
+                        <div className="text-sm text-black font-bold">Assigned to: {task.assignedTo? task.assignedTo : "NONE"}</div>
+>>>>>>> Stashed changes
                         {/* the tags */}
                         {task.tags && (
                         <div className="flex space-x-2 mt-2">
