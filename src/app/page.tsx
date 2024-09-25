@@ -5,23 +5,18 @@ import PopUp from "@/components/PopUp";
 import AddTaskPage from "@/components/AddTask";
 import BacklogCard from "@/components/BacklogCard";
 import IndividualTaskInfo from "@/components/IndividualTask";
-<<<<<<< Updated upstream
-import NavBar  from "@/components/NavigatorBar";
-import {TaskData} from "@/utils/interface";
-import { updateTask, addTask, deleteTask, fetchTask } from '@/utils/database';
-=======
 import HorizontalNavbar from '@/components/HorizontalNavBar';
 import NavBar from "@/components/NavigatorBar";
 import { TaskData } from "@/utils/interface";
 import { updateTask, addTask, deleteTask, fetchTask } from "@/utils/database";
 import CreateSprint from "@/components/CreateSprint";
->>>>>>> Stashed changes
 
 export default function Home() {
   const [isOpen, setIsOpen] = useState(false);
   const [databases, setDatabases] = useState<string[]>([]);
   const [taskOpen, setTaskOpen] = useState<boolean>(false);
   const [createOpen, setCreateOpen] = useState<boolean>(false);
+  const [createSprintOpen, setCreateSprintOpen] = useState<boolean>(false);
   const bounty = {
     title: "Bounty Title",
     description: "Description",
@@ -81,22 +76,6 @@ export default function Home() {
   ];
 
   return (
-<<<<<<< Updated upstream
-    <main
-      className="w-full flex min-h-screen bg-cover bg-center"
-      style={{ backgroundImage: "url('/background/background1.png')" }}
-    >
-      <NavBar />
-      <div className="flex-1 flex flex-col items-center justify-between p-4 ml-64">
-        <div className="w-full">
-          <BacklogCard taskOpen={taskOpen} setTaskOpen={setTaskOpen} createOpen={createOpen} setCreateOpen={setCreateOpen}/> {/* Add BacklogCard component here */}
-        </div>
-      </div>
-      <PopUp isOpen={createOpen} setIsOpen={setCreateOpen}>
-          <AddTaskPage setIsOpen={setCreateOpen}/>
-      </PopUp>
-    </main>
-=======
     <div>
       <HorizontalNavbar />
       <main
@@ -132,6 +111,5 @@ export default function Home() {
         </PopUp>
       </main>
     </div>
->>>>>>> Stashed changes
   );
 }

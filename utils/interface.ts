@@ -8,9 +8,6 @@ export interface TaskData {
     finishedBy? : string;
     priority?   : string;
     tags?       : string[];
-<<<<<<< Updated upstream
-    isDeleted?  : boolean
-=======
     createdAt?: string;
     isDeleted?  : boolean;
 }
@@ -20,5 +17,4 @@ export interface SprintData {
     startDate: Date;
     endDate: Date;
     status: string;
->>>>>>> Stashed changes
 }
