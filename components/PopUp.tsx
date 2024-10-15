@@ -18,7 +18,7 @@ const PopUp = ({isOpen, setIsOpen, children } : ModalProps) => {
   
   const customStyles = {
     overlay: {
-      backgroundColor: 'rgba(0, 0, 0, 0.1)',
+      backgroundColor: "rgba(0, 0, 0, 0.1)",
     },
     content: {
       top: '50%',
@@ -34,25 +34,27 @@ const PopUp = ({isOpen, setIsOpen, children } : ModalProps) => {
       transform: 'translate(-50%, -50%)',
       backgroundColor: "#f9f9f9",
       border: "none",
-      boxShadow: '0 0 10px 5px rgba(200, 200, 200, 0.9)', // Add this line for gradient gray outline
+      boxShadow: "0 0 10px 5px rgba(200, 200, 200, 0.9)", // Add this line for gradient gray outline
     },
   };
 
   return (
-      <Modal
-        isOpen={isOpen}
-        ariaHideApp={false}
-        onRequestClose={() => setIsOpen(false)}
-        style={customStyles as Styles}
-      >
-        <div className="flex flex-row justify-between text-white">
-            <div></div>
-            <div className="bg-black text-white" onClick={()=>setIsOpen(false)}><IoMdClose/></div>
+    <Modal
+      isOpen={isOpen}
+      ariaHideApp={false}
+      onRequestClose={() => setIsOpen(false)}
+      style={customStyles as Styles}
+    >
+      <div className="flex flex-row justify-between text-white">
+        <div></div>
+        <div className="bg-black text-white" onClick={() => setIsOpen(false)}>
+          <IoMdClose />
         </div>
-        <div className="flex flex-col items-center justify-center">
-            {children}
-        </div>
-      </Modal>
+      </div>
+      <div className="flex flex-col items-center justify-center">
+        {children}
+      </div>
+    </Modal>
   );
 };
 
