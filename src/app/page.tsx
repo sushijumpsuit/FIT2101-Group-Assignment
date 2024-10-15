@@ -115,6 +115,7 @@ export default function Home() {
             />
           </a>
         </div>
+<<<<<<< HEAD
       </div>
       <PopUp isOpen={isOpen} setIsOpen={setIsOpen}>
         <div className="m-6 bg-white p-4 rounded-lg w-full">
@@ -127,5 +128,21 @@ export default function Home() {
         <BacklogCard /> {/* Add BacklogCard component here */}
       </div>
     </main>
+=======
+        <PopUp isOpen={createOpen} setIsOpen={setCreateOpen}>
+          <AddTaskPage setIsOpen={setCreateOpen} />
+        </PopUp>
+        {isThemeSelectorOpen && (
+          <ThemeSelector 
+            onThemeChange={handleThemeChange}
+            onClose={() => setIsThemeSelectorOpen(false)}
+          />
+        )}
+      </main>
+      <MediumPopUp isOpen={!loggedIn} setIsOpen={(_:any)=>{}}>
+          <UserLogin />
+      </MediumPopUp>
+    </>
+>>>>>>> 21e84555d20cc0c2adc19456e48715f82e388a78
   );
 }
